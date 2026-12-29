@@ -1,0 +1,217 @@
+<resources>
+    <string name="app_name">BorrowBox</string>
+    <string name="tagline">Share more, buy less</string>
+    <string name="back">Back</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_browse">Browse</string>
+    <string name="nav_my_items">My Items</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Sign in and registration -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Log in to borrow and lend with your community.</string>
+    <string name="register_title">Create account</string>
+    <string name="register_subtitle">Your details are saved on this phone only.</string>
+    <string name="hint_identifier">Email or user name</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone">Phone number</string>
+    <string name="helper_password">At least 8 characters</string>
+    <string name="action_login">Log in</string>
+    <string name="action_create_account">Create an account</string>
+    <string name="action_register">Register</string>
+    <string name="demo_title">Try it with sample data</string>
+    <string name="demo_message">Three demo accounts share the password demo1234: Sara Ahmed, Omar Khan and Lina Haddad. Switch between them to see both sides of a request.</string>
+    <string name="action_fill_demo">Fill in Sara\'s account</string>
+    <string name="registered">Account created. Welcome, %1$s!</string>
+
+    <!-- Home and browse -->
+    <string name="home_welcome">Hello, %1$s</string>
+    <string name="home_subtitle">What do you need today?</string>
+    <string name="hint_search">Search items or owners</string>
+    <string name="action_search">Search</string>
+    <string name="section_categories">Categories</string>
+    <string name="section_recent">Recently added</string>
+    <string name="section_available">Available items</string>
+    <string name="action_see_all">See all</string>
+    <string name="home_empty">Nobody has an item available right now.</string>
+    <string name="due_message">Return to %1$s. %2$s.</string>
+    <string name="browse_title">Browse items</string>
+    <string name="filter_all">All</string>
+    <string name="filter_available_only">Available only</string>
+    <string name="action_view_details">View details</string>
+    <string name="owner_line">Owner: %1$s</string>
+    <string name="empty_browse_title">No items found</string>
+    <string name="empty_browse_message">Try another word or category, or turn off \"Available only\".</string>
+    <plurals name="item_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+
+    <!-- Categories -->
+    <string name="category_tools">Tools</string>
+    <string name="category_electronics">Electronics</string>
+    <string name="category_kitchen">Kitchen</string>
+    <string name="category_sports">Sports</string>
+    <string name="category_outdoor">Outdoor</string>
+    <string name="category_books">Books</string>
+    <string name="category_party">Party</string>
+    <string name="category_other">Other</string>
+
+    <!-- Item details -->
+    <string name="details_title">Item details</string>
+    <string name="section_owner">Owner</string>
+    <string name="section_instructions">How to borrow</string>
+    <string name="instructions">1. Tap Request to borrow and pick your return date. The owner prefers to lend this for %1$s.\n2. Wait for %2$s to accept.\n3. Contact the owner to agree where to collect it.\n4. Bring it back in the same condition by the return date, then tap Mark as returned in My borrowings.</string>
+    <string name="action_request">Request to borrow</string>
+    <string name="action_edit_item">Edit item</string>
+    <string name="action_request_pending">Request sent, waiting for the owner</string>
+    <string name="action_not_available">Not available right now</string>
+    <string name="picker_return_date">Choose a return date</string>
+    <string name="request_saved_title">Request saved</string>
+    <string name="request_saved_message">%1$s can accept or reject it. BorrowBox keeps everything on this phone for now, so log in here as %1$s to answer it.</string>
+    <string name="action_view_requests">View requests</string>
+    <string name="action_ok">OK</string>
+
+    <!-- My items and the item form -->
+    <string name="my_items_title">My items</string>
+    <string name="action_add_item">Add item</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="my_item_line">%1$s, up to %2$s</string>
+    <string name="empty_my_items_title">You have not listed anything yet</string>
+    <string name="empty_my_items_message">Tap Add item to share something you rarely use.</string>
+    <string name="add_item_title">Add item</string>
+    <string name="edit_item_title">Edit item</string>
+    <string name="hint_item_name">Item name</string>
+    <string name="label_category">Category</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_days">Preferred borrowing duration</string>
+    <string name="helper_days">Between 1 and 90 days</string>
+    <string name="suffix_days">days</string>
+    <string name="label_available">Available to borrow</string>
+    <string name="note_available">Turn this off to pause new requests.</string>
+    <string name="note_borrowed">Someone has this item now. It becomes available again when it is returned.</string>
+    <string name="action_choose_photo">Choose photo</string>
+    <string name="action_remove_photo">Remove photo</string>
+    <string name="action_save_item">Save item</string>
+    <string name="action_delete_item">Delete item</string>
+    <string name="item_saved">Item saved</string>
+    <string name="item_deleted">Item deleted</string>
+    <string name="delete_title">Delete %1$s?</string>
+    <string name="delete_message">Its requests and borrowing history are deleted too. This cannot be undone.</string>
+    <string name="action_keep">Keep</string>
+
+    <!-- Requests -->
+    <string name="requests_title">Borrowing requests</string>
+    <string name="tab_incoming">Incoming</string>
+    <string name="tab_outgoing">Outgoing</string>
+    <string name="request_from">From %1$s</string>
+    <string name="request_to">To %1$s</string>
+    <string name="request_dates">Requested %1$s. Return by %2$s.</string>
+    <string name="action_accept">Accept</string>
+    <string name="action_reject">Reject</string>
+    <string name="action_cancel_request">Cancel request</string>
+    <string name="accept_title">Lend %1$s to %2$s?</string>
+    <string name="accept_message">It is due back on %1$s. Other pending requests for this item will be rejected.</string>
+    <string name="reject_title">Reject this request?</string>
+    <string name="reject_message">%1$s will see it as rejected.</string>
+    <string name="cancel_title">Cancel your request?</string>
+    <string name="cancel_message">You can ask for %1$s again later.</string>
+    <string name="request_accepted">Request accepted</string>
+    <string name="request_rejected">Request rejected</string>
+    <string name="request_cancelled">Request cancelled</string>
+    <string name="empty_incoming_title">No incoming requests</string>
+    <string name="empty_incoming_message">When someone asks to borrow your items, you can accept or reject it here.</string>
+    <string name="empty_outgoing_title">No outgoing requests</string>
+    <string name="empty_outgoing_message">Find something in Browse and tap Request to borrow.</string>
+
+    <!-- Borrowings -->
+    <string name="borrowings_title">My borrowings</string>
+    <string name="tab_borrowed">Borrowed by me</string>
+    <string name="tab_lent">Lent by me</string>
+    <string name="borrowed_from">Borrowed from %1$s</string>
+    <string name="lent_to">Borrower: %1$s</string>
+    <string name="label_borrowed_on">Borrowed</string>
+    <string name="label_return_by">Return by</string>
+    <string name="label_remaining">Remaining</string>
+    <string name="remaining_none">Done</string>
+    <string name="due_today">Due today</string>
+    <plurals name="days_left">
+        <item quantity="one">%d day left</item>
+        <item quantity="other">%d days left</item>
+    </plurals>
+    <plurals name="days_overdue">
+        <item quantity="one">%d day overdue</item>
+        <item quantity="other">%d days overdue</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <string name="action_mark_returned">Mark as returned</string>
+    <string name="action_confirm_return">Confirm return</string>
+    <string name="return_title">Is %1$s back with its owner?</string>
+    <string name="return_message">It becomes available for others to borrow.</string>
+    <string name="action_not_yet">Not yet</string>
+    <string name="returned">%1$s is returned and available again</string>
+    <string name="empty_borrowed_title">You have not borrowed anything</string>
+    <string name="empty_borrowed_message">Items appear here after an owner accepts your request.</string>
+    <string name="empty_lent_title">You have not lent anything</string>
+    <string name="empty_lent_message">Items appear here after you accept a request.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="edit_profile_title">Edit profile</string>
+    <string name="action_edit_profile">Edit profile</string>
+    <string name="action_save_changes">Save changes</string>
+    <string name="profile_saved">Profile saved</string>
+    <string name="action_logout">Log out</string>
+    <string name="logout_title">Log out of BorrowBox?</string>
+    <string name="logout_message">Your items and requests stay saved on this phone.</string>
+    <string name="action_stay">Stay</string>
+    <string name="prototype_note">This prototype keeps all accounts, items and requests on this phone. Other phones cannot see them until an online service is added.</string>
+
+    <!-- Status labels -->
+    <string name="status_available">Available</string>
+    <string name="status_borrowed">Borrowed</string>
+    <string name="status_unavailable">Not available</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_accepted">Accepted</string>
+    <string name="status_rejected">Rejected</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="status_on_loan">On loan</string>
+    <string name="status_overdue">Overdue</string>
+    <string name="status_returned">Returned</string>
+
+    <!-- Errors -->
+    <string name="error_required">Fill in this field</string>
+    <string name="error_check_form">Check the fields marked in red</string>
+    <string name="error_name">Enter your name, without an @ sign</string>
+    <string name="error_email">Enter an email like name@example.com</string>
+    <string name="error_phone">Enter a phone number with 7 to 15 digits</string>
+    <string name="error_password_short">Use at least 8 characters</string>
+    <string name="error_password_mismatch">The passwords do not match</string>
+    <string name="error_description_short">Write at least 10 characters so borrowers know what it is</string>
+    <string name="error_category">Choose a category</string>
+    <string name="error_days">Enter a number from 1 to 90</string>
+    <string name="error_email_taken">An account already uses this email</string>
+    <string name="error_wrong_credentials">The email, user name or password is not right</string>
+    <string name="error_image">That photo could not be opened. Try another one.</string>
+    <string name="error_item_missing">This item no longer exists</string>
+    <string name="error_item_unavailable">This item is not available right now</string>
+    <string name="error_own_item">You cannot borrow your own item</string>
+    <string name="error_return_date_past">Choose a return date after today</string>
+    <string name="error_already_requested">You already have a pending request for this item</string>
+    <string name="error_accept_unavailable">Make the item available before accepting a request</string>
+    <string name="error_request_expired">The requested return date has passed. Reject it and ask for a new request.</string>
+    <string name="error_request_closed">This request was already answered or cancelled</string>
+    <string name="error_already_returned">This item was already returned</string>
+    <string name="error_delete_borrowed">This item is borrowed. Delete it after it is returned.</string>
+    <string name="error_not_allowed">Your account cannot do that</string>
+</resources>
