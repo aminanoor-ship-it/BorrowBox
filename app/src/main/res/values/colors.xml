@@ -1,0 +1,22 @@
+<resources>
+    <color name="deep_blue">#123C8C</color>
+    <color name="deep_blue_dark">#0B2A66</color>
+    <color name="light_blue">#7DB9F5</color>
+    <color name="light_blue_container">#DFECFB</color>
+    <color name="background">#F4F7FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#14213D</color>
+    <color name="text_secondary">#56627A</color>
+    <color name="outline">#D3DCE9</color>
+    <color name="placeholder_icon">#5C8FD0</color>
+    <color name="on_blue_secondary">#C9DDF7</color>
+
+    <color name="good">#17693E</color>
+    <color name="good_container">#DDF3E6</color>
+    <color name="waiting">#7A4A00</color>
+    <color name="waiting_container">#FDEBC8</color>
+    <color name="bad">#B3261E</color>
+    <color name="bad_container">#FBE3E1</color>
+    <color name="neutral">#4C5870</color>
+    <color name="neutral_container">#E8EDF4</color>
+</resources>

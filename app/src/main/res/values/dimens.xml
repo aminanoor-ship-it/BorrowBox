@@ -1,0 +1,9 @@
+<resources>
+    <dimen name="screen_margin">20dp</dimen>
+    <!-- Side space around forms and text; grows on wide screens so lines stay readable. -->
+    <dimen name="form_margin">20dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="detail_image_height">240dp</dimen>
+    <!-- Room for the add button below the last card. -->
+    <dimen name="list_bottom">88dp</dimen>
+</resources>
